@@ -7,7 +7,7 @@ llm = OpenAI(
   base_url="https://generativelanguage.googleapis.com/v1beta/", 
   api_key=api_key)
 
-st.write("## ChatPQP 🤖")
+st.write("## Chat 🤖")
 
 if "msg_list" not in st.session_state:
     st.session_state["msg_list"] = []
